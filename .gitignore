@@ -1,0 +1,30 @@
+# Compiled class files
+out/
+target/
+
+# Maven
+.mvn/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (generated at runtime)
+data/
+
+# Logs
+*.log
